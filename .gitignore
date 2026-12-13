@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.env
+.env.*
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+artifacts/
+.DS_Store
+Thumbs.db
