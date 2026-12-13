@@ -1,6 +1,11 @@
 {
-  "generated_at": 1797164994,
-  "netuid": 1,
+  "generated_at": 1797178322,
+  "netuid": 711,
+  "bittensor_testnet": {
+    "network": "wss://test.finney.opentensor.ai:443",
+    "netuid": 711,
+    "extrinsic": "8652833-5"
+  },
   "epochs_simulated": 8,
   "leaderboard": [
     {
@@ -114,7 +119,7 @@
       "epoch": 1,
       "tasks_merkle_root": "0xe20a57ec9cba9a7c9f427f83d3a7a80e6a6f4eac9de7ed1c8b794be272ca5bfb",
       "weights_merkle_root": "0x134b165469aaa02d6c6c1b4640b5aaad1624d16718ff7384455367f0fbc28c6a",
-      "bundle_sha256": "0xef5bcf66f896b62cb1c9629fd6da5d7a742fc9238d08bd80ec91be810a9a5ab1",
+      "bundle_sha256": "0x40a23a876b0cdff673dc66bbdbd1058f011a18fbc558a9648c9faca3a4e70a15",
       "weights": {
         "5Gambler004": 0.0,
         "5HonestBayes002": 0.0,
@@ -138,7 +143,7 @@
       "epoch": 2,
       "tasks_merkle_root": "0x3c8d87eb5b2e582ca154217b59922653bad028f5ff5d508d596817d91e7b0ee0",
       "weights_merkle_root": "0xafce5bc8e0f33ab98bd578ac05726ce0843f76cef0a17505ad2fd8e135c5413b",
-      "bundle_sha256": "0xcc7c06e9b3aace142d136a200ba1a95a78796bf90d89dd1a58127e814e928181",
+      "bundle_sha256": "0x44775c1bdf9e4c7bef6eef5ce20875efadaf9339930ee799be8f8e1121c9e22b",
       "weights": {
         "5Gambler004": 0.0,
         "5HonestBayes002": 0.47309,
@@ -162,7 +167,7 @@
       "epoch": 3,
       "tasks_merkle_root": "0x11436fce8b4b9fdb91ae357674f555711be77adc7d2a5fadd651f95e4256c745",
       "weights_merkle_root": "0xbeddbd08d93761ddbaecc30ea6bedb13662e9b2cc15bd70fa855c72f423150d8",
-      "bundle_sha256": "0x91c190455a6f9c7222b6fcc8cc7b4f2f24d96aa836c66c8f9e96ff0dd13fc1c9",
+      "bundle_sha256": "0x632e789acda521fb257a6a608539cd2cf1663f4e3dab02fe81e80bb9feff1206",
       "weights": {
         "5Gambler004": 0.0,
         "5HonestBayes002": 0.48885,
@@ -186,7 +191,7 @@
       "epoch": 4,
       "tasks_merkle_root": "0x8def6242991dd3f1365e82e907ba50905cf78462a84a3ae2c2b4d67c70ec7564",
       "weights_merkle_root": "0x4abf8bdc9e3719c327ededccea316590e378479d2ef45f4cc394293d5eeab95b",
-      "bundle_sha256": "0xd361fb6f1528376e91a6d7303595e6dfd34aa020119b538d22ef9ca68aa95695",
+      "bundle_sha256": "0xce4671195068902baaf1047682a0eb6847dbad13e6d66f0a83ce76b0236aa23b",
       "weights": {
         "5Gambler004": 0.0,
         "5HonestBayes002": 0.48277,
@@ -210,7 +215,7 @@
       "epoch": 5,
       "tasks_merkle_root": "0xc2d0d5150bcdccfd9159b9b5233e5327c23d10120875400c5dafb5b4fdcdadd6",
       "weights_merkle_root": "0x2e0d2176636e362c3650ad98c957d0c1a69d5247e1966228fc6fc9b46f980327",
-      "bundle_sha256": "0x9174fe6f84054c4c771f748cd4d206b748641248ebd4cc48f965c13fca58217a",
+      "bundle_sha256": "0x9b14abfb64647ecc86ceb6702d37bfaf30758b5bcd5405da6fd86781f2a2024a",
       "weights": {
         "5Gambler004": 0.0,
         "5HonestBayes002": 0.30445,
@@ -234,7 +239,7 @@
       "epoch": 6,
       "tasks_merkle_root": "0x0f884ce65a72d0d727a4b91f2bcc3ddf3b204d7d030ffb8c3d186b4024df918c",
       "weights_merkle_root": "0x558837e97a8226186d958c55f629ce6d1b676ea97ac0b7daaa0ec470c979a3c6",
-      "bundle_sha256": "0xd587f2a103b37de8dc2a66691a363feb42b2da5be8affb1395c8b89c7f194b3a",
+      "bundle_sha256": "0x2949211d2d553c643d576c7fd109a9f13d20fda80377637be4ca5255c4e475c2",
       "weights": {
         "5Gambler004": 0.0,
         "5HonestBayes002": 0.50791,
@@ -258,7 +263,7 @@
       "epoch": 7,
       "tasks_merkle_root": "0xda36aea2fe14c674214c079df4ae5642f5d5140f57f5e37ee5a1b563ddd4ffbc",
       "weights_merkle_root": "0x18bacfd8bfb40bb1d0fdcc77b82186694ba6603ffa84f5ebcf67dbbf4de3d398",
-      "bundle_sha256": "0xd0358e9c7ade5219602d4547ddac6a8d220057d8c5634eac7cea93de07e862d5",
+      "bundle_sha256": "0xfb6aa3b623ceb78839ed437327f87930f68914ff4e993a0ad5b987479dd65c54",
       "weights": {
         "5Gambler004": 0.0,
         "5HonestBayes002": 0.50451,
@@ -282,7 +287,7 @@
       "epoch": 8,
       "tasks_merkle_root": "0x9dc6ebd7fc9f2d52e7557bc9c4e5733fa688cf04000a1343f00c8ab6c024b3b9",
       "weights_merkle_root": "0x3c98f8c7fc566ec1fbc43d88849a5e393c8f30e15102ef3e78a0c62719d72921",
-      "bundle_sha256": "0xe7df5122b464ad59b58d3ea39d256cca1e8597700166ad578dd2296e7ae91212",
+      "bundle_sha256": "0xb028cac432e97580dff380c4909b3441deaa6fc6e573f00ab07a78827edcd909",
       "weights": {
         "5Gambler004": 0.0,
         "5HonestBayes002": 0.48228,
@@ -305,28 +310,100 @@
   ],
   "live_tasks": [
     {
-      "task_id": "pm-9-7770281",
+      "task_id": "pm-9-7773928",
       "source": "polymarket",
-      "asset_or_slug": "cs2-navi-furia-2026-12-13",
-      "question": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+      "asset_or_slug": "atp-cazaux-monday-2026-12-13",
+      "question": "Copenhagen: Arthur Cazaux vs Johannus Monday",
       "task_type": "binary",
-      "market_prob": 0.085,
-      "volume_24h_usd": 6034809.08,
+      "market_prob": 0.695,
+      "volume_24h_usd": 858062.06,
       "mark_price": 0.0,
       "funding_rate_hourly": 0.0,
       "baseline_quantiles": [],
-      "commit_deadline": 1797165285,
-      "reveal_deadline": 1797165585,
-      "resolve_time": 1797251385,
+      "commit_deadline": 1797178612,
+      "reveal_deadline": 1797178912,
+      "resolve_time": 1797264712,
       "drand_round": 9000,
       "quant_forecast": {
-        "prob": 0.105397
+        "prob": 0.677267
       },
       "bayesian_forecast": {
-        "prob": 0.128929
+        "prob": 0.668197
       },
-      "calibrated_consensus_prob": 0.115986,
-      "edge_vs_market_bps": 310
+      "calibrated_consensus_prob": 0.673185,
+      "edge_vs_market_bps": -218
+    },
+    {
+      "task_id": "pm-9-7785035",
+      "source": "polymarket",
+      "asset_or_slug": "atp-hinschi-carou-2026-12-13",
+      "question": "Blumenau: Joao Hinsching vs Ignacio Carou",
+      "task_type": "binary",
+      "market_prob": 0.235,
+      "volume_24h_usd": 835570.38,
+      "mark_price": 0.0,
+      "funding_rate_hourly": 0.0,
+      "baseline_quantiles": [],
+      "commit_deadline": 1797178612,
+      "reveal_deadline": 1797178912,
+      "resolve_time": 1797264712,
+      "drand_round": 9001,
+      "quant_forecast": {
+        "prob": 0.256878
+      },
+      "bayesian_forecast": {
+        "prob": 0.26973
+      },
+      "calibrated_consensus_prob": 0.262661,
+      "edge_vs_market_bps": 277
+    },
+    {
+      "task_id": "pm-9-7797646",
+      "source": "polymarket",
+      "asset_or_slug": "dota2-ty-liquid-2026-12-13-game1",
+      "question": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
+      "task_type": "binary",
+      "market_prob": 0.74,
+      "volume_24h_usd": 663330.19,
+      "mark_price": 0.0,
+      "funding_rate_hourly": 0.0,
+      "baseline_quantiles": [],
+      "commit_deadline": 1797178612,
+      "reveal_deadline": 1797178912,
+      "resolve_time": 1797264712,
+      "drand_round": 9002,
+      "quant_forecast": {
+        "prob": 0.719377
+      },
+      "bayesian_forecast": {
+        "prob": 0.70793
+      },
+      "calibrated_consensus_prob": 0.714226,
+      "edge_vs_market_bps": -258
+    },
+    {
+      "task_id": "pm-9-7797650",
+      "source": "polymarket",
+      "asset_or_slug": "dota2-ty-liquid-2026-12-13",
+      "question": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+      "task_type": "binary",
+      "market_prob": 0.81,
+      "volume_24h_usd": 384038.29,
+      "mark_price": 0.0,
+      "funding_rate_hourly": 0.0,
+      "baseline_quantiles": [],
+      "commit_deadline": 1797178612,
+      "reveal_deadline": 1797178912,
+      "resolve_time": 1797264712,
+      "drand_round": 9003,
+      "quant_forecast": {
+        "prob": 0.769148
+      },
+      "bayesian_forecast": {
+        "prob": 0.755059
+      },
+      "calibrated_consensus_prob": 0.762808,
+      "edge_vs_market_bps": -472
     },
     {
       "task_id": "pm-9-7393476",
@@ -334,143 +411,47 @@
       "asset_or_slug": "iran-full-airspace-closure-by-december-15-2026",
       "question": "Iran full airspace closure by December 15, 2026?",
       "task_type": "binary",
-      "market_prob": 0.3715,
-      "volume_24h_usd": 372864.37,
+      "market_prob": 0.274,
+      "volume_24h_usd": 348975.61,
       "mark_price": 0.0,
       "funding_rate_hourly": 0.0,
       "baseline_quantiles": [],
-      "commit_deadline": 1797165285,
-      "reveal_deadline": 1797165585,
-      "resolve_time": 1797251385,
-      "drand_round": 9001,
-      "quant_forecast": {
-        "prob": 0.392598
-      },
-      "bayesian_forecast": {
-        "prob": 0.397787
-      },
-      "calibrated_consensus_prob": 0.394933,
-      "edge_vs_market_bps": 234
-    },
-    {
-      "task_id": "pm-9-7762431",
-      "source": "polymarket",
-      "asset_or_slug": "bkkls-kk13-okk-2026-12-12",
-      "question": "Kk Cacak 94 vs. OKK Beograd",
-      "task_type": "binary",
-      "market_prob": 0.505,
-      "volume_24h_usd": 264676.61,
-      "mark_price": 0.0,
-      "funding_rate_hourly": 0.0,
-      "baseline_quantiles": [],
-      "commit_deadline": 1797165285,
-      "reveal_deadline": 1797165585,
-      "resolve_time": 1797251385,
-      "drand_round": 9002,
-      "quant_forecast": {
-        "prob": 0.50415
-      },
-      "bayesian_forecast": {
-        "prob": 0.503953
-      },
-      "calibrated_consensus_prob": 0.504061,
-      "edge_vs_market_bps": -9
-    },
-    {
-      "task_id": "pm-9-1105742",
-      "source": "polymarket",
-      "asset_or_slug": "will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
-      "question": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
-      "task_type": "binary",
-      "market_prob": 0.0415,
-      "volume_24h_usd": 229095.5,
-      "mark_price": 0.0,
-      "funding_rate_hourly": 0.0,
-      "baseline_quantiles": [],
-      "commit_deadline": 1797165285,
-      "reveal_deadline": 1797165585,
-      "resolve_time": 1797251385,
-      "drand_round": 9003,
-      "quant_forecast": {
-        "prob": 0.068758
-      },
-      "bayesian_forecast": {
-        "prob": 0.095305
-      },
-      "calibrated_consensus_prob": 0.080704,
-      "edge_vs_market_bps": 392
-    },
-    {
-      "task_id": "pm-9-6684984",
-      "source": "polymarket",
-      "asset_or_slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
-      "question": "Will FURIA Win the PGL Major Singapore 2026?",
-      "task_type": "binary",
-      "market_prob": 0.91,
-      "volume_24h_usd": 221479.99,
-      "mark_price": 0.0,
-      "funding_rate_hourly": 0.0,
-      "baseline_quantiles": [],
-      "commit_deadline": 1797165285,
-      "reveal_deadline": 1797165585,
-      "resolve_time": 1797251385,
+      "commit_deadline": 1797178612,
+      "reveal_deadline": 1797178912,
+      "resolve_time": 1797264712,
       "drand_round": 9004,
       "quant_forecast": {
-        "prob": 0.872174
+        "prob": 0.308153
       },
       "bayesian_forecast": {
-        "prob": 0.850837
+        "prob": 0.317732
       },
-      "calibrated_consensus_prob": 0.862572,
-      "edge_vs_market_bps": -474
-    },
-    {
-      "task_id": "pm-9-3215013",
-      "source": "polymarket",
-      "asset_or_slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "task_type": "binary",
-      "market_prob": 0.745,
-      "volume_24h_usd": 207484.13,
-      "mark_price": 0.0,
-      "funding_rate_hourly": 0.0,
-      "baseline_quantiles": [],
-      "commit_deadline": 1797165285,
-      "reveal_deadline": 1797165585,
-      "resolve_time": 1797251385,
-      "drand_round": 9005,
-      "quant_forecast": {
-        "prob": 0.708861
-      },
-      "bayesian_forecast": {
-        "prob": 0.698338
-      },
-      "calibrated_consensus_prob": 0.704126,
-      "edge_vs_market_bps": -409
+      "calibrated_consensus_prob": 0.312464,
+      "edge_vs_market_bps": 385
     },
     {
       "task_id": "hl-fund-9-BTC",
       "source": "hyperliquid_funding",
       "asset_or_slug": "BTC",
-      "question": "Will BTC 8h Hyperliquid funding close positive (current -0.82 bps/8h)?",
+      "question": "Will BTC 8h Hyperliquid funding close positive (current -1.51 bps/8h)?",
       "task_type": "binary",
-      "market_prob": 0.324407,
-      "volume_24h_usd": 1804528249.5,
-      "mark_price": 47650.0,
-      "funding_rate_hourly": -1.01888e-05,
+      "market_prob": 0.203788,
+      "volume_24h_usd": 1967623875.54,
+      "mark_price": 47826.0,
+      "funding_rate_hourly": -1.89276e-05,
       "baseline_quantiles": [],
-      "commit_deadline": 1797165287,
-      "reveal_deadline": 1797165587,
-      "resolve_time": 1797193787,
+      "commit_deadline": 1797178614,
+      "reveal_deadline": 1797178914,
+      "resolve_time": 1797207114,
       "drand_round": 9100,
       "quant_forecast": {
-        "prob": 0.387826
+        "prob": 0.299862
       },
       "bayesian_forecast": {
-        "prob": 0.394501
+        "prob": 0.312826
       },
-      "calibrated_consensus_prob": 0.39083,
-      "edge_vs_market_bps": 664
+      "calibrated_consensus_prob": 0.305696,
+      "edge_vs_market_bps": 1019
     },
     {
       "task_id": "hl-vol-9-BTC",
@@ -479,9 +460,9 @@
       "question": "Predict BTC next-8h realized volatility quantiles (q10..q90, annualized %).",
       "task_type": "quantile",
       "market_prob": 0.5,
-      "volume_24h_usd": 1804528249.5,
-      "mark_price": 47650.0,
-      "funding_rate_hourly": -1.01888e-05,
+      "volume_24h_usd": 1967623875.54,
+      "mark_price": 47826.0,
+      "funding_rate_hourly": -1.89276e-05,
       "baseline_quantiles": [
         25.2,
         33.6,
@@ -489,26 +470,26 @@
         52.5,
         67.2
       ],
-      "commit_deadline": 1797165287,
-      "reveal_deadline": 1797165587,
-      "resolve_time": 1797193787,
+      "commit_deadline": 1797178614,
+      "reveal_deadline": 1797178914,
+      "resolve_time": 1797207114,
       "drand_round": 9201,
       "quant_forecast": {
         "quantiles": [
-          26.946,
-          35.928,
-          44.91,
-          56.137,
-          71.856
+          28.443,
+          37.925,
+          47.406,
+          59.257,
+          75.849
         ]
       },
       "bayesian_forecast": {
         "quantiles": [
-          25.879,
-          35.216,
-          44.465,
-          56.137,
-          73.99
+          27.109,
+          36.891,
+          46.579,
+          58.806,
+          77.507
         ]
       }
     },
@@ -516,25 +497,25 @@
       "task_id": "hl-fund-9-ETH",
       "source": "hyperliquid_funding",
       "asset_or_slug": "ETH",
-      "question": "Will ETH 8h Hyperliquid funding close positive (current +0.79 bps/8h)?",
+      "question": "Will ETH 8h Hyperliquid funding close positive (current +1.00 bps/8h)?",
       "task_type": "binary",
-      "market_prob": 0.67143,
-      "volume_24h_usd": 375508895.47,
-      "mark_price": 1470.1,
-      "funding_rate_hourly": 9.9258e-06,
+      "market_prob": 0.71095,
+      "volume_24h_usd": 423359528.25,
+      "mark_price": 1477.2,
+      "funding_rate_hourly": 1.25e-05,
       "baseline_quantiles": [],
-      "commit_deadline": 1797165287,
-      "reveal_deadline": 1797165587,
-      "resolve_time": 1797193787,
+      "commit_deadline": 1797178614,
+      "reveal_deadline": 1797178914,
+      "resolve_time": 1797207114,
       "drand_round": 9102,
       "quant_forecast": {
-        "prob": 0.609373
+        "prob": 0.636453
       },
       "bayesian_forecast": {
-        "prob": 0.602878
+        "prob": 0.628178
       },
-      "calibrated_consensus_prob": 0.60645,
-      "edge_vs_market_bps": -650
+      "calibrated_consensus_prob": 0.632729,
+      "edge_vs_market_bps": -782
     },
     {
       "task_id": "hl-vol-9-ETH",
@@ -543,9 +524,9 @@
       "question": "Predict ETH next-8h realized volatility quantiles (q10..q90, annualized %).",
       "task_type": "quantile",
       "market_prob": 0.5,
-      "volume_24h_usd": 375508895.47,
-      "mark_price": 1470.1,
-      "funding_rate_hourly": 9.9258e-06,
+      "volume_24h_usd": 423359528.25,
+      "mark_price": 1477.2,
+      "funding_rate_hourly": 1.25e-05,
       "baseline_quantiles": [
         33.0,
         44.0,
@@ -553,26 +534,26 @@
         68.75,
         88.0
       ],
-      "commit_deadline": 1797165287,
-      "reveal_deadline": 1797165587,
-      "resolve_time": 1797193787,
+      "commit_deadline": 1797178614,
+      "reveal_deadline": 1797178914,
+      "resolve_time": 1797207114,
       "drand_round": 9203,
       "quant_forecast": {
         "quantiles": [
-          35.227,
-          46.97,
-          58.712,
-          73.39,
-          93.94
+          35.805,
+          47.74,
+          59.675,
+          74.594,
+          95.48
         ]
       },
       "bayesian_forecast": {
         "quantiles": [
-          33.84,
-          46.05,
-          58.144,
-          73.407,
-          96.752
+          34.315,
+          46.696,
+          58.96,
+          74.437,
+          98.109
         ]
       }
     },
@@ -580,25 +561,25 @@
       "task_id": "hl-fund-9-SOL",
       "source": "hyperliquid_funding",
       "asset_or_slug": "SOL",
-      "question": "Will SOL 8h Hyperliquid funding close positive (current -0.09 bps/8h)?",
+      "question": "Will SOL 8h Hyperliquid funding close positive (current -0.04 bps/8h)?",
       "task_type": "binary",
-      "market_prob": 0.480449,
-      "volume_24h_usd": 98686286.69,
-      "mark_price": 57.316,
-      "funding_rate_hourly": -1.0867e-06,
+      "market_prob": 0.491681,
+      "volume_24h_usd": 91724148.18,
+      "mark_price": 57.603,
+      "funding_rate_hourly": -4.622e-07,
       "baseline_quantiles": [],
-      "commit_deadline": 1797165287,
-      "reveal_deadline": 1797165587,
-      "resolve_time": 1797193787,
+      "commit_deadline": 1797178614,
+      "reveal_deadline": 1797178914,
+      "resolve_time": 1797207114,
       "drand_round": 9104,
       "quant_forecast": {
-        "prob": 0.487831
+        "prob": 0.494824
       },
       "bayesian_forecast": {
-        "prob": 0.488527
+        "prob": 0.495119
       },
-      "calibrated_consensus_prob": 0.488144,
-      "edge_vs_market_bps": 77
+      "calibrated_consensus_prob": 0.494957,
+      "edge_vs_market_bps": 33
     },
     {
       "task_id": "hl-vol-9-SOL",
@@ -607,9 +588,9 @@
       "question": "Predict SOL next-8h realized volatility quantiles (q10..q90, annualized %).",
       "task_type": "quantile",
       "market_prob": 0.5,
-      "volume_24h_usd": 98686286.69,
-      "mark_price": 57.316,
-      "funding_rate_hourly": -1.0867e-06,
+      "volume_24h_usd": 91724148.18,
+      "mark_price": 57.603,
+      "funding_rate_hourly": -4.622e-07,
       "baseline_quantiles": [
         46.8,
         62.4,
@@ -617,26 +598,26 @@
         97.5,
         124.8
       ],
-      "commit_deadline": 1797165287,
-      "reveal_deadline": 1797165587,
-      "resolve_time": 1797193787,
+      "commit_deadline": 1797178614,
+      "reveal_deadline": 1797178914,
+      "resolve_time": 1797207114,
       "drand_round": 9205,
       "quant_forecast": {
         "quantiles": [
-          47.146,
-          62.861,
-          78.576,
-          98.22,
-          125.722
+          46.947,
+          62.596,
+          78.245,
+          97.806,
+          125.192
         ]
       },
       "bayesian_forecast": {
         "quantiles": [
-          45.68,
-          62.163,
-          78.488,
-          99.091,
-          130.604
+          45.517,
+          61.94,
+          78.208,
+          98.737,
+          130.138
         ]
       }
     },
@@ -647,13 +628,13 @@
       "question": "Will HYPE 8h Hyperliquid funding close positive (current +1.00 bps/8h)?",
       "task_type": "binary",
       "market_prob": 0.71095,
-      "volume_24h_usd": 152246490.04,
-      "mark_price": 60.856,
+      "volume_24h_usd": 158593433.34,
+      "mark_price": 61.222,
       "funding_rate_hourly": 1.25e-05,
       "baseline_quantiles": [],
-      "commit_deadline": 1797165287,
-      "reveal_deadline": 1797165587,
-      "resolve_time": 1797193787,
+      "commit_deadline": 1797178614,
+      "reveal_deadline": 1797178914,
+      "resolve_time": 1797207114,
       "drand_round": 9106,
       "quant_forecast": {
         "prob": 0.636453
@@ -671,8 +652,8 @@
       "question": "Predict HYPE next-8h realized volatility quantiles (q10..q90, annualized %).",
       "task_type": "quantile",
       "market_prob": 0.5,
-      "volume_24h_usd": 152246490.04,
-      "mark_price": 60.856,
+      "volume_24h_usd": 158593433.34,
+      "mark_price": 61.222,
       "funding_rate_hourly": 1.25e-05,
       "baseline_quantiles": [
         46.8,
@@ -681,9 +662,9 @@
         97.5,
         124.8
       ],
-      "commit_deadline": 1797165287,
-      "reveal_deadline": 1797165587,
-      "resolve_time": 1797193787,
+      "commit_deadline": 1797178614,
+      "reveal_deadline": 1797178914,
+      "resolve_time": 1797207114,
       "drand_round": 9207,
       "quant_forecast": {
         "quantiles": [
@@ -707,18 +688,18 @@
   ],
   "og_galileo": {
     "chain_id": 16602,
-    "block_number": 70705433,
+    "block_number": 70733316,
     "rpc_url": "https://evmrpc-testnet.0g.ai",
     "explorer_url": "https://chainscan-galileo.0g.ai",
     "registry_address": "0xf60c1725c854cb5C7a113BB63801631a715e42bA",
     "deploy_tx": "0x98cbcf15e052d25f7595b6c78e7c0d340873f61af10cdccd668ebd854c0aff73",
     "reachable": true,
     "latest_audit_call": {
-      "netuid": 1,
+      "netuid": 711,
       "epochId": 8,
       "tasksMerkleRoot": "0x9dc6ebd7fc9f2d52e7557bc9c4e5733fa688cf04000a1343f00c8ab6c024b3b9",
       "weightsMerkleRoot": "0x3c98f8c7fc566ec1fbc43d88849a5e393c8f30e15102ef3e78a0c62719d72921",
-      "bundleSha256": "0xe7df5122b464ad59b58d3ea39d256cca1e8597700166ad578dd2296e7ae91212",
+      "bundleSha256": "0xb028cac432e97580dff380c4909b3441deaa6fc6e573f00ab07a78827edcd909",
       "avgBrierE6": 168286,
       "minerCount": 7
     }

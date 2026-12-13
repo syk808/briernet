@@ -1,8 +1,8 @@
 # BrierNet — Bittensor Calibration & Tail-Risk Subnet (+ 0G Galileo Audit Bridge)
 
 **Live Interactive Dashboard**: https://syk808.github.io/briernet/
-**Primary Track**: 2026 Bittensor Global Hackathon — Track 1 (Build a Subnet)
-**Modular Audit Bridge**: 0G Bridge by AKINDO — Live on **0G Galileo Testnet (`16602`)**: [`0xf60c1725c854cb5C7a113BB63801631a715e42bA`](https://chainscan-galileo.0g.ai/address/0xf60c1725c854cb5C7a113BB63801631a715e42bA) ([deploy tx](https://chainscan-galileo.0g.ai/tx/0x98cbcf15e052d25f7595b6c78e7c0d340873f61af10cdccd668ebd854c0aff73))
+**Primary Track**: 2026 Bittensor Global Hackathon — Track 1 (Build a Subnet) — **Live on Bittensor Testnet (`wss://test.finney.opentensor.ai:443`) as `NetUID 711`** (subnet extrinsic `8652833-5`; UID 0 validator + UID 1 miner registered via extrinsic `8652838-7`)
+**Modular Audit Bridge**: 0G Bridge by AKINDO — Live & Exact-Match Verified on **0G Galileo Testnet (`16602`)**: [`0xf60c1725c854cb5C7a113BB63801631a715e42bA`](https://chainscan-galileo.0g.ai/address/0xf60c1725c854cb5C7a113BB63801631a715e42bA) ([deploy tx](https://chainscan-galileo.0g.ai/tx/0x98cbcf15e052d25f7595b6c78e7c0d340873f61af10cdccd668ebd854c0aff73))
 
 BrierNet is a Bittensor subnet whose miners compete to produce **calibrated, manipulation-resistant probability distributions and volatility quantiles** for live **Polymarket** prediction markets and **Hyperliquid** perpetual futures regimes, anchored into an immutable SHA-256 Merkle audit registry on **0G Galileo Testnet (`16602`)**.
 
@@ -47,15 +47,11 @@ cd contracts && forge test -vv
 ## Testnet Deployment Commands (Bittensor Testnet + 0G Galileo)
 
 ```bash
-# A) Bittensor Testnet (wss://test.finney.opentensor.ai:443)
+# A) Bittensor Testnet (wss://test.finney.opentensor.ai:443 — Live NetUID 711)
 pip install -e ".[bittensor]"
-btcli wallet new_coldkey --wallet.name briernet_owner
-btcli wallet new_hotkey --wallet.name briernet_owner --wallet.hotkey validator
-# Claim free Testnet TAO in Bittensor Discord #testnet-faucet, then register subnet:
-btcli subnet create --subtensor.network test --wallet.name briernet_owner
-# Start miner & validator pointing to your assigned <NETUID>:
-briernet-miner --network test --netuid <NETUID> --wallet-name briernet_owner --wallet-hotkey miner1
-briernet-validator --network test --netuid <NETUID> --wallet-name briernet_owner --wallet-hotkey validator
+# Start miner & validator pointing to live NetUID 711 (or your own registered NetUID):
+briernet-miner --network test --netuid 711 --wallet-name briernet_owner --wallet-hotkey miner1
+briernet-validator --network test --netuid 711 --wallet-name briernet_owner --wallet-hotkey validator
 
 # B) 0G Galileo Testnet (Chain ID 16602, RPC https://evmrpc-testnet.0g.ai)
 # Claim free 0G testnet tokens at https://faucet.0g.ai, then deploy:

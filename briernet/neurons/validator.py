@@ -317,7 +317,7 @@ def _submit_subtensor_weights(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run BrierNet Bittensor Validator Neuron")
-    parser.add_argument("--netuid", type=int, default=1)
+    parser.add_argument("--netuid", type=int, default=711)
     parser.add_argument("--network", type=str, default="test")
     parser.add_argument("--wallet-name", type=str, default="briernet_validator")
     parser.add_argument("--wallet-hotkey", type=str, default="default")

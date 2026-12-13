@@ -183,7 +183,7 @@ class BrierNetMinerNode:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run BrierNet Bittensor Miner Neuron")
-    parser.add_argument("--netuid", type=int, default=1, help="Bittensor Subnet NetUID")
+    parser.add_argument("--netuid", type=int, default=711, help="Bittensor Subnet NetUID")
     parser.add_argument("--network", type=str, default="test", help="Subtensor network (test|finney|local)")
     parser.add_argument("--wallet-name", type=str, default="briernet_miner")
     parser.add_argument("--wallet-hotkey", type=str, default="default")

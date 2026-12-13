@@ -258,7 +258,7 @@
           <span class="brand-sub">Bittensor Calibration Subnet · 0G Galileo Audit Bridge</span>
         </div>
         <div class="pills tabular">
-          <span class="pill pill-accent">Bittensor Track 1 · Commit-Reveal + Yuma</span>
+          <span class="pill pill-accent">Bittensor Testnet · NetUID 711 (Live)</span>
           <a id="og-pill" class="pill pill-live" href="https://chainscan-galileo.0g.ai/address/0xf60c1725c854cb5C7a113BB63801631a715e42bA" target="_blank" rel="noreferrer">
             0G Galileo (16602): checking...
           </a>
@@ -655,11 +655,12 @@
         document.getElementById("kpi-cid").textContent = shortHex(digest);
         const list = document.getElementById("og-kv-list");
         list.replaceChildren();
+        const bt = baseSnapshot.bittensor_testnet || {};
         const rows = [
           ["Target Network", "0G Galileo Testnet (Chain ID 16602)", null],
           ["Live Registry Contract", regAddr, `https://chainscan-galileo.0g.ai/address/${regAddr}`],
-          ["Epoch / NetUID", `Epoch #${call.epochId ?? "--"} · NetUID ${call.netuid ?? 1}`, null],
-          ["Tasks Merkle Root", call.tasksMerkleRoot || "--", null],
+          ["Bittensor Testnet Subnet", `NetUID ${call.netuid ?? bt.netuid ?? 711} · extrinsic ${bt.extrinsic || "8652833-5"}`, null],
+          ["Epoch / Tasks Root", `Epoch #${call.epochId ?? "--"} · ${shortHex(call.tasksMerkleRoot)}`, null],
           ["Weights Merkle Root", call.weightsMerkleRoot || "--", null],
           ["Audit Bundle SHA-256", digest || "--", null],
           ["Avg Brier (1e6) / Miners", `${call.avgBrierE6 ?? "--"} · ${call.minerCount ?? "--"} miners`, null],

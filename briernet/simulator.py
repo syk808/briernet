@@ -24,6 +24,8 @@ from briernet.miners.models import (
 )
 from briernet.neurons.validator import BrierNetValidatorEngine
 from briernet.og_bridge import (
+    BITTENSOR_TESTNET_EXTRINSIC,
+    BITTENSOR_TESTNET_NETUID,
     OG_GALILEO_DEPLOY_TX,
     OG_GALILEO_REGISTRY_ADDRESS,
     format_registry_call_params,
@@ -65,7 +67,7 @@ def build_default_miner_roster() -> list[BaseCalibrationMiner]:
 
 def run_full_benchmark(
     epochs: int = 8,
-    netuid: int = 1,
+    netuid: int = BITTENSOR_TESTNET_NETUID,
     include_live_feeds: bool = True,
     out_snapshot_path: Path | None = None,
     out_audit_dir: Path | None = None,
@@ -210,6 +212,11 @@ def run_full_benchmark(
     result = {
         "generated_at": int(time.time()),
         "netuid": netuid,
+        "bittensor_testnet": {
+            "network": "wss://test.finney.opentensor.ai:443",
+            "netuid": BITTENSOR_TESTNET_NETUID,
+            "extrinsic": BITTENSOR_TESTNET_EXTRINSIC,
+        },
         "epochs_simulated": epochs,
         "leaderboard": leaderboard,
         "epoch_history": epoch_history,
