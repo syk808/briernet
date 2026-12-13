@@ -259,7 +259,7 @@
         </div>
         <div class="pills tabular">
           <span class="pill pill-accent">Bittensor Track 1 · Commit-Reveal + Yuma</span>
-          <a id="og-pill" class="pill pill-live" href="https://chainscan-galileo.0g.ai" target="_blank" rel="noreferrer">
+          <a id="og-pill" class="pill pill-live" href="https://chainscan-galileo.0g.ai/address/0xf60c1725c854cb5C7a113BB63801631a715e42bA" target="_blank" rel="noreferrer">
             0G Galileo (16602): checking...
           </a>
           <button id="refresh-live-btn" type="button" class="btn btn-primary">Refresh 0G &amp; Hyperliquid</button>
@@ -648,23 +648,35 @@
 
       function renderOgAudit() {
         if (!baseSnapshot) return;
-        const call = (baseSnapshot.og_galileo && baseSnapshot.og_galileo.latest_audit_call) || {};
+        const og = baseSnapshot.og_galileo || {};
+        const call = og.latest_audit_call || {};
         const digest = call.bundleSha256 || call.storageRootCid || "";
+        const regAddr = og.registry_address || "0xf60c1725c854cb5C7a113BB63801631a715e42bA";
         document.getElementById("kpi-cid").textContent = shortHex(digest);
         const list = document.getElementById("og-kv-list");
         list.replaceChildren();
         const rows = [
-          ["Target Network", "0G Galileo Testnet (Chain ID 16602)"],
-          ["Epoch / NetUID", `Epoch #${call.epochId ?? "--"} · NetUID ${call.netuid ?? 1}`],
-          ["Tasks Merkle Root", call.tasksMerkleRoot || "--"],
-          ["Weights Merkle Root", call.weightsMerkleRoot || "--"],
-          ["Audit Bundle SHA-256", digest || "--"],
-          ["Avg Brier (1e6) / Miners", `${call.avgBrierE6 ?? "--"} · ${call.minerCount ?? "--"} miners`],
+          ["Target Network", "0G Galileo Testnet (Chain ID 16602)", null],
+          ["Live Registry Contract", regAddr, `https://chainscan-galileo.0g.ai/address/${regAddr}`],
+          ["Epoch / NetUID", `Epoch #${call.epochId ?? "--"} · NetUID ${call.netuid ?? 1}`, null],
+          ["Tasks Merkle Root", call.tasksMerkleRoot || "--", null],
+          ["Weights Merkle Root", call.weightsMerkleRoot || "--", null],
+          ["Audit Bundle SHA-256", digest || "--", null],
+          ["Avg Brier (1e6) / Miners", `${call.avgBrierE6 ?? "--"} · ${call.minerCount ?? "--"} miners`, null],
         ];
-        for (const [k, v] of rows) {
+        for (const [k, v, href] of rows) {
           const row = el("div", "kv-row");
           row.appendChild(el("span", "kv-k", k));
-          row.appendChild(el("span", "mono", v));
+          if (href) {
+            const link = el("a", "mono", v);
+            link.href = href;
+            link.target = "_blank";
+            link.rel = "noreferrer";
+            link.style.color = "var(--accent)";
+            row.appendChild(link);
+          } else {
+            row.appendChild(el("span", "mono", v));
+          }
           list.appendChild(row);
         }
       }

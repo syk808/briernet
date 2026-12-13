@@ -4,106 +4,81 @@ pragma solidity ^0.8.24;
 /// @title BrierNetAuditRegistry
 /// @notice Immutable on-chain Epoch Audit & Content-Digest Registry for BrierNet
 ///         (Bittensor Decentralized Calibration & Tail-Risk Subnet) on 0G Galileo Testnet (16602).
-/// @dev Anchors domain-separated SHA-256 Merkle roots (using odd-node promotion, no self-duplication)
+/// @dev Anchors domain-separated SHA-256 Merkle roots (odd-node promotion, no self-duplication)
 ///      of verified Commit-Reveal forecasts, Brier/CRPS scores, and Bittensor Yuma Consensus uint16
-///      weights. Downstream DeFi protocols can verify inclusion on-chain via `verifyMerkleProof`.
+///      weights. Verifies inclusion proofs against anchored roots via EVM SHA-256 precompile (0x02).
 contract BrierNetAuditRegistry {
     struct EpochAudit {
         bytes32 tasksMerkleRoot;
         bytes32 weightsMerkleRoot;
         bytes32 bundleSha256;
-        uint32 avgBrierE6;
-        uint16 minerCount;
-        uint64 recordedAt;
-        address submitter;
+        // Packed metadata word: [avgBrierE6:32 | minerCount:16 | recordedAt:48 | submitter:160]
+        uint256 packedMeta;
     }
 
-    address public owner;
+    address public immutable owner;
     mapping(address => bool) public isValidator;
-    mapping(uint16 => mapping(uint64 => EpochAudit)) public audits;
-    mapping(uint16 => uint64) public latestEpoch;
+    mapping(uint256 => mapping(uint256 => EpochAudit)) public audits;
+    mapping(uint256 => uint256) public latestEpoch;
 
     event ValidatorUpdated(address indexed validator, bool authorized);
-    event OwnershipTransferred(address indexed previousOwner, address indexed newOwner);
     event EpochAuditRecorded(
-        uint16 indexed netuid,
-        uint64 indexed epochId,
+        uint256 indexed netuid,
+        uint256 indexed epochId,
         bytes32 tasksMerkleRoot,
         bytes32 weightsMerkleRoot,
         bytes32 bundleSha256,
-        uint32 avgBrierE6,
-        uint16 minerCount,
+        uint256 avgBrierE6,
+        uint256 minerCount,
         address indexed submitter
     );
 
-    error OnlyOwner();
-    error OnlyValidator();
-    error ZeroAddress();
-    error ZeroRoot();
-    error InvalidBrierScore();
-    error InvalidMinerCount();
-    error EpochAlreadyRecorded(uint16 netuid, uint64 epochId);
+    error Unauthorized();
+    error InvalidParams();
+    error EpochAlreadyRecorded();
 
-    modifier onlyOwner() {
-        if (msg.sender != owner) revert OnlyOwner();
-        _;
+    constructor() {
+        owner = msg.sender;
     }
 
-    modifier onlyValidator() {
-        if (!isValidator[msg.sender]) revert OnlyValidator();
-        _;
-    }
-
-    constructor(address initialOwner) {
-        if (initialOwner == address(0)) revert ZeroAddress();
-        owner = initialOwner;
-        isValidator[initialOwner] = true;
-        emit OwnershipTransferred(address(0), initialOwner);
-        emit ValidatorUpdated(initialOwner, true);
-    }
-
-    function setValidator(address validator, bool authorized) external onlyOwner {
-        if (validator == address(0)) revert ZeroAddress();
+    function setValidator(address validator, bool authorized) external {
+        if (msg.sender != owner) revert Unauthorized();
+        if (validator == address(0)) revert InvalidParams();
         isValidator[validator] = authorized;
         emit ValidatorUpdated(validator, authorized);
     }
 
-    function transferOwnership(address newOwner) external onlyOwner {
-        if (newOwner == address(0)) revert ZeroAddress();
-        address prev = owner;
-        owner = newOwner;
-        emit OwnershipTransferred(prev, newOwner);
-    }
-
     /// @notice Record an immutable Bittensor epoch calibration audit & SHA-256 bundle digest.
-    /// @dev Unified `(netuid, epochId, ...)` parameter ordering matches storage, events, and view functions.
     function recordEpochAudit(
-        uint16 netuid,
-        uint64 epochId,
+        uint256 netuid,
+        uint256 epochId,
         bytes32 tasksMerkleRoot,
         bytes32 weightsMerkleRoot,
         bytes32 bundleSha256,
-        uint32 avgBrierE6,
-        uint16 minerCount
-    ) external onlyValidator {
-        if (tasksMerkleRoot == bytes32(0) || weightsMerkleRoot == bytes32(0) || bundleSha256 == bytes32(0)) {
-            revert ZeroRoot();
-        }
-        if (avgBrierE6 > 1_000_000) revert InvalidBrierScore();
-        if (minerCount == 0) revert InvalidMinerCount();
-        if (audits[netuid][epochId].recordedAt != 0) {
-            revert EpochAlreadyRecorded(netuid, epochId);
-        }
+        uint256 avgBrierE6,
+        uint256 minerCount
+    ) external {
+        if (msg.sender != owner && !isValidator[msg.sender]) revert Unauthorized();
+        if (
+            tasksMerkleRoot == bytes32(0) ||
+            weightsMerkleRoot == bytes32(0) ||
+            bundleSha256 == bytes32(0) ||
+            avgBrierE6 > 1_000_000 ||
+            minerCount == 0 ||
+            minerCount > 65_535
+        ) revert InvalidParams();
 
-        audits[netuid][epochId] = EpochAudit({
-            tasksMerkleRoot: tasksMerkleRoot,
-            weightsMerkleRoot: weightsMerkleRoot,
-            bundleSha256: bundleSha256,
-            avgBrierE6: avgBrierE6,
-            minerCount: minerCount,
-            recordedAt: uint64(block.timestamp),
-            submitter: msg.sender
-        });
+        EpochAudit storage slot = audits[netuid][epochId];
+        if (slot.packedMeta != 0) revert EpochAlreadyRecorded();
+
+        slot.tasksMerkleRoot = tasksMerkleRoot;
+        slot.weightsMerkleRoot = weightsMerkleRoot;
+        slot.bundleSha256 = bundleSha256;
+        slot.packedMeta =
+            (avgBrierE6 << 224) |
+            (minerCount << 208) |
+            (uint256(uint48(block.timestamp)) << 160) |
+            uint256(uint160(msg.sender));
 
         if (epochId > latestEpoch[netuid]) {
             latestEpoch[netuid] = epochId;
@@ -121,49 +96,55 @@ contract BrierNetAuditRegistry {
         );
     }
 
-    /// @notice Verify a domain-separated SHA-256 Merkle inclusion proof matching `briernet/commit_reveal.py`.
-    /// @dev Leaf hash = sha256(0x00 || canonicalLeaf); internal node = sha256(0x01 || left || right).
+    /// @notice Verify a domain-separated SHA-256 Merkle inclusion proof against an anchored epoch root.
+    /// @dev Leaf = sha256(0x00 || canonicalLeaf); node = sha256(0x01 || left || right).
     ///      `sideFlags` bit `i` = 0 if sibling `proof[i]` is on the right, 1 if on the left.
-    ///      Enforces `(sideFlags >> proof.length) == 0` so unused high bits cannot forge replay indices.
-    function verifyMerkleProof(
-        bytes32 root,
+    ///      Enforces `root != 0 && proof.length < 256 && (sideFlags >> proof.length) == 0`.
+    function verifyEpochInclusion(
+        uint256 netuid,
+        uint256 epochId,
+        bool isWeight,
         bytes calldata canonicalLeaf,
         bytes32[] calldata proof,
         uint256 sideFlags
-    ) public pure returns (bool) {
-        if (root == bytes32(0)) return false;
-        if (proof.length >= 256 || (sideFlags >> proof.length) != 0) return false;
+    ) external view returns (bool) {
+        EpochAudit storage a = audits[netuid][epochId];
+        bytes32 root = isWeight ? a.weightsMerkleRoot : a.tasksMerkleRoot;
+        if (root == bytes32(0) || proof.length >= 256 || (sideFlags >> proof.length) != 0) {
+            return false;
+        }
 
-        bytes32 computed = sha256(abi.encodePacked(bytes1(0x00), canonicalLeaf));
-        uint256 flags = sideFlags;
-        for (uint256 i = 0; i < proof.length; i++) {
-            if ((flags & 1) == 0) {
-                computed = sha256(abi.encodePacked(bytes1(0x01), computed, proof[i]));
-            } else {
-                computed = sha256(abi.encodePacked(bytes1(0x01), proof[i], computed));
+        bytes32 computed;
+        assembly {
+            let ptr := mload(0x40)
+            mstore8(ptr, 0x00)
+            calldatacopy(add(ptr, 1), canonicalLeaf.offset, canonicalLeaf.length)
+            if iszero(staticcall(gas(), 0x02, ptr, add(canonicalLeaf.length, 1), 0x00, 0x20)) {
+                revert(0, 0)
             }
-            flags >>= 1;
+            computed := mload(0x00)
+
+            mstore8(ptr, 0x01)
+            let flags := sideFlags
+            let end := add(proof.offset, shl(5, proof.length))
+            for { let p := proof.offset } lt(p, end) { p := add(p, 0x20) } {
+                let sib := calldataload(p)
+                switch and(flags, 1)
+                case 0 {
+                    mstore(add(ptr, 1), computed)
+                    mstore(add(ptr, 33), sib)
+                }
+                default {
+                    mstore(add(ptr, 1), sib)
+                    mstore(add(ptr, 33), computed)
+                }
+                if iszero(staticcall(gas(), 0x02, ptr, 0x41, 0x00, 0x20)) {
+                    revert(0, 0)
+                }
+                computed := mload(0x00)
+                flags := shr(1, flags)
+            }
         }
         return computed == root;
-    }
-
-    function verifyTaskInclusion(
-        uint16 netuid,
-        uint64 epochId,
-        bytes calldata canonicalTaskLeaf,
-        bytes32[] calldata proof,
-        uint256 sideFlags
-    ) external view returns (bool) {
-        return verifyMerkleProof(audits[netuid][epochId].tasksMerkleRoot, canonicalTaskLeaf, proof, sideFlags);
-    }
-
-    function verifyWeightInclusion(
-        uint16 netuid,
-        uint64 epochId,
-        bytes calldata canonicalWeightLeaf,
-        bytes32[] calldata proof,
-        uint256 sideFlags
-    ) external view returns (bool) {
-        return verifyMerkleProof(audits[netuid][epochId].weightsMerkleRoot, canonicalWeightLeaf, proof, sideFlags);
     }
 }

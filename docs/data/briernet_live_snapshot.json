@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797163007,
+  "generated_at": 1797164994,
   "netuid": 1,
   "epochs_simulated": 8,
   "leaderboard": [
@@ -310,47 +310,23 @@
       "asset_or_slug": "cs2-navi-furia-2026-12-13",
       "question": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
       "task_type": "binary",
-      "market_prob": 0.245,
-      "volume_24h_usd": 5399525.09,
+      "market_prob": 0.085,
+      "volume_24h_usd": 6034809.08,
       "mark_price": 0.0,
       "funding_rate_hourly": 0.0,
       "baseline_quantiles": [],
-      "commit_deadline": 1797163294,
-      "reveal_deadline": 1797163594,
-      "resolve_time": 1797249394,
+      "commit_deadline": 1797165285,
+      "reveal_deadline": 1797165585,
+      "resolve_time": 1797251385,
       "drand_round": 9000,
       "quant_forecast": {
-        "prob": 0.26641
+        "prob": 0.105397
       },
       "bayesian_forecast": {
-        "prob": 0.278692
+        "prob": 0.128929
       },
-      "calibrated_consensus_prob": 0.271937,
-      "edge_vs_market_bps": 269
-    },
-    {
-      "task_id": "pm-9-7780512",
-      "source": "polymarket",
-      "asset_or_slug": "dota2-liquid-1win-2026-12-13-game1",
-      "question": "Dota 2: Team Liquid vs 1win - Game 1 Winner",
-      "task_type": "binary",
-      "market_prob": 0.285,
-      "volume_24h_usd": 812958.24,
-      "mark_price": 0.0,
-      "funding_rate_hourly": 0.0,
-      "baseline_quantiles": [],
-      "commit_deadline": 1797163294,
-      "reveal_deadline": 1797163594,
-      "resolve_time": 1797249394,
-      "drand_round": 9001,
-      "quant_forecast": {
-        "prob": 0.304107
-      },
-      "bayesian_forecast": {
-        "prob": 0.314213
-      },
-      "calibrated_consensus_prob": 0.308655,
-      "edge_vs_market_bps": 237
+      "calibrated_consensus_prob": 0.115986,
+      "edge_vs_market_bps": 310
     },
     {
       "task_id": "pm-9-7393476",
@@ -358,23 +334,23 @@
       "asset_or_slug": "iran-full-airspace-closure-by-december-15-2026",
       "question": "Iran full airspace closure by December 15, 2026?",
       "task_type": "binary",
-      "market_prob": 0.3625,
-      "volume_24h_usd": 372469.08,
+      "market_prob": 0.3715,
+      "volume_24h_usd": 372864.37,
       "mark_price": 0.0,
       "funding_rate_hourly": 0.0,
       "baseline_quantiles": [],
-      "commit_deadline": 1797163294,
-      "reveal_deadline": 1797163594,
-      "resolve_time": 1797249394,
-      "drand_round": 9002,
+      "commit_deadline": 1797165285,
+      "reveal_deadline": 1797165585,
+      "resolve_time": 1797251385,
+      "drand_round": 9001,
       "quant_forecast": {
-        "prob": 0.384957
+        "prob": 0.392598
       },
       "bayesian_forecast": {
-        "prob": 0.390527
+        "prob": 0.397787
       },
-      "calibrated_consensus_prob": 0.387464,
-      "edge_vs_market_bps": 250
+      "calibrated_consensus_prob": 0.394933,
+      "edge_vs_market_bps": 234
     },
     {
       "task_id": "pm-9-7762431",
@@ -383,14 +359,14 @@
       "question": "Kk Cacak 94 vs. OKK Beograd",
       "task_type": "binary",
       "market_prob": 0.505,
-      "volume_24h_usd": 263711.16,
+      "volume_24h_usd": 264676.61,
       "mark_price": 0.0,
       "funding_rate_hourly": 0.0,
       "baseline_quantiles": [],
-      "commit_deadline": 1797163294,
-      "reveal_deadline": 1797163594,
-      "resolve_time": 1797249394,
-      "drand_round": 9003,
+      "commit_deadline": 1797165285,
+      "reveal_deadline": 1797165585,
+      "resolve_time": 1797251385,
+      "drand_round": 9002,
       "quant_forecast": {
         "prob": 0.50415
       },
@@ -406,23 +382,47 @@
       "asset_or_slug": "will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
       "question": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
       "task_type": "binary",
-      "market_prob": 0.042,
-      "volume_24h_usd": 228930.5,
+      "market_prob": 0.0415,
+      "volume_24h_usd": 229095.5,
       "mark_price": 0.0,
       "funding_rate_hourly": 0.0,
       "baseline_quantiles": [],
-      "commit_deadline": 1797163294,
-      "reveal_deadline": 1797163594,
-      "resolve_time": 1797249394,
-      "drand_round": 9004,
+      "commit_deadline": 1797165285,
+      "reveal_deadline": 1797165585,
+      "resolve_time": 1797251385,
+      "drand_round": 9003,
       "quant_forecast": {
-        "prob": 0.069425
+        "prob": 0.068758
       },
       "bayesian_forecast": {
-        "prob": 0.095907
+        "prob": 0.095305
       },
-      "calibrated_consensus_prob": 0.081342,
-      "edge_vs_market_bps": 393
+      "calibrated_consensus_prob": 0.080704,
+      "edge_vs_market_bps": 392
+    },
+    {
+      "task_id": "pm-9-6684984",
+      "source": "polymarket",
+      "asset_or_slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
+      "question": "Will FURIA Win the PGL Major Singapore 2026?",
+      "task_type": "binary",
+      "market_prob": 0.91,
+      "volume_24h_usd": 221479.99,
+      "mark_price": 0.0,
+      "funding_rate_hourly": 0.0,
+      "baseline_quantiles": [],
+      "commit_deadline": 1797165285,
+      "reveal_deadline": 1797165585,
+      "resolve_time": 1797251385,
+      "drand_round": 9004,
+      "quant_forecast": {
+        "prob": 0.872174
+      },
+      "bayesian_forecast": {
+        "prob": 0.850837
+      },
+      "calibrated_consensus_prob": 0.862572,
+      "edge_vs_market_bps": -474
     },
     {
       "task_id": "pm-9-3215013",
@@ -431,13 +431,13 @@
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "task_type": "binary",
       "market_prob": 0.745,
-      "volume_24h_usd": 217926.69,
+      "volume_24h_usd": 207484.13,
       "mark_price": 0.0,
       "funding_rate_hourly": 0.0,
       "baseline_quantiles": [],
-      "commit_deadline": 1797163294,
-      "reveal_deadline": 1797163594,
-      "resolve_time": 1797249394,
+      "commit_deadline": 1797165285,
+      "reveal_deadline": 1797165585,
+      "resolve_time": 1797251385,
       "drand_round": 9005,
       "quant_forecast": {
         "prob": 0.708861
@@ -452,25 +452,25 @@
       "task_id": "hl-fund-9-BTC",
       "source": "hyperliquid_funding",
       "asset_or_slug": "BTC",
-      "question": "Will BTC 8h Hyperliquid funding close positive (current -1.68 bps/8h)?",
+      "question": "Will BTC 8h Hyperliquid funding close positive (current -0.82 bps/8h)?",
       "task_type": "binary",
-      "market_prob": 0.181285,
-      "volume_24h_usd": 1739894579.43,
-      "mark_price": 47670.0,
-      "funding_rate_hourly": -2.09398e-05,
+      "market_prob": 0.324407,
+      "volume_24h_usd": 1804528249.5,
+      "mark_price": 47650.0,
+      "funding_rate_hourly": -1.01888e-05,
       "baseline_quantiles": [],
-      "commit_deadline": 1797163296,
-      "reveal_deadline": 1797163596,
-      "resolve_time": 1797191796,
+      "commit_deadline": 1797165287,
+      "reveal_deadline": 1797165587,
+      "resolve_time": 1797193787,
       "drand_round": 9100,
       "quant_forecast": {
-        "prob": 0.281284
+        "prob": 0.387826
       },
       "bayesian_forecast": {
-        "prob": 0.295785
+        "prob": 0.394501
       },
-      "calibrated_consensus_prob": 0.287809,
-      "edge_vs_market_bps": 1065
+      "calibrated_consensus_prob": 0.39083,
+      "edge_vs_market_bps": 664
     },
     {
       "task_id": "hl-vol-9-BTC",
@@ -479,9 +479,9 @@
       "question": "Predict BTC next-8h realized volatility quantiles (q10..q90, annualized %).",
       "task_type": "quantile",
       "market_prob": 0.5,
-      "volume_24h_usd": 1739894579.43,
-      "mark_price": 47670.0,
-      "funding_rate_hourly": -2.09398e-05,
+      "volume_24h_usd": 1804528249.5,
+      "mark_price": 47650.0,
+      "funding_rate_hourly": -1.01888e-05,
       "baseline_quantiles": [
         25.2,
         33.6,
@@ -489,26 +489,26 @@
         52.5,
         67.2
       ],
-      "commit_deadline": 1797163296,
-      "reveal_deadline": 1797163596,
-      "resolve_time": 1797191796,
+      "commit_deadline": 1797165287,
+      "reveal_deadline": 1797165587,
+      "resolve_time": 1797193787,
       "drand_round": 9201,
       "quant_forecast": {
         "quantiles": [
-          28.788,
-          38.384,
-          47.98,
-          59.976,
-          76.769
+          26.946,
+          35.928,
+          44.91,
+          56.137,
+          71.856
         ]
       },
       "bayesian_forecast": {
         "quantiles": [
-          27.392,
-          37.276,
-          47.066,
-          59.421,
-          78.317
+          25.879,
+          35.216,
+          44.465,
+          56.137,
+          73.99
         ]
       }
     },
@@ -516,25 +516,25 @@
       "task_id": "hl-fund-9-ETH",
       "source": "hyperliquid_funding",
       "asset_or_slug": "ETH",
-      "question": "Will ETH 8h Hyperliquid funding close positive (current +1.00 bps/8h)?",
+      "question": "Will ETH 8h Hyperliquid funding close positive (current +0.79 bps/8h)?",
       "task_type": "binary",
-      "market_prob": 0.71095,
-      "volume_24h_usd": 365372450.08,
-      "mark_price": 1473.6,
-      "funding_rate_hourly": 1.25e-05,
+      "market_prob": 0.67143,
+      "volume_24h_usd": 375508895.47,
+      "mark_price": 1470.1,
+      "funding_rate_hourly": 9.9258e-06,
       "baseline_quantiles": [],
-      "commit_deadline": 1797163296,
-      "reveal_deadline": 1797163596,
-      "resolve_time": 1797191796,
+      "commit_deadline": 1797165287,
+      "reveal_deadline": 1797165587,
+      "resolve_time": 1797193787,
       "drand_round": 9102,
       "quant_forecast": {
-        "prob": 0.636453
+        "prob": 0.609373
       },
       "bayesian_forecast": {
-        "prob": 0.628178
+        "prob": 0.602878
       },
-      "calibrated_consensus_prob": 0.632729,
-      "edge_vs_market_bps": -782
+      "calibrated_consensus_prob": 0.60645,
+      "edge_vs_market_bps": -650
     },
     {
       "task_id": "hl-vol-9-ETH",
@@ -543,9 +543,9 @@
       "question": "Predict ETH next-8h realized volatility quantiles (q10..q90, annualized %).",
       "task_type": "quantile",
       "market_prob": 0.5,
-      "volume_24h_usd": 365372450.08,
-      "mark_price": 1473.6,
-      "funding_rate_hourly": 1.25e-05,
+      "volume_24h_usd": 375508895.47,
+      "mark_price": 1470.1,
+      "funding_rate_hourly": 9.9258e-06,
       "baseline_quantiles": [
         33.0,
         44.0,
@@ -553,26 +553,26 @@
         68.75,
         88.0
       ],
-      "commit_deadline": 1797163296,
-      "reveal_deadline": 1797163596,
-      "resolve_time": 1797191796,
+      "commit_deadline": 1797165287,
+      "reveal_deadline": 1797165587,
+      "resolve_time": 1797193787,
       "drand_round": 9203,
       "quant_forecast": {
         "quantiles": [
-          35.805,
-          47.74,
-          59.675,
-          74.594,
-          95.48
+          35.227,
+          46.97,
+          58.712,
+          73.39,
+          93.94
         ]
       },
       "bayesian_forecast": {
         "quantiles": [
-          34.315,
-          46.696,
-          58.96,
-          74.437,
-          98.109
+          33.84,
+          46.05,
+          58.144,
+          73.407,
+          96.752
         ]
       }
     },
@@ -580,25 +580,25 @@
       "task_id": "hl-fund-9-SOL",
       "source": "hyperliquid_funding",
       "asset_or_slug": "SOL",
-      "question": "Will SOL 8h Hyperliquid funding close positive (current +0.38 bps/8h)?",
+      "question": "Will SOL 8h Hyperliquid funding close positive (current -0.09 bps/8h)?",
       "task_type": "binary",
-      "market_prob": 0.585316,
-      "volume_24h_usd": 97209183.16,
-      "mark_price": 57.461,
-      "funding_rate_hourly": 4.7866e-06,
+      "market_prob": 0.480449,
+      "volume_24h_usd": 98686286.69,
+      "mark_price": 57.316,
+      "funding_rate_hourly": -1.0867e-06,
       "baseline_quantiles": [],
-      "commit_deadline": 1797163296,
-      "reveal_deadline": 1797163596,
-      "resolve_time": 1797191796,
+      "commit_deadline": 1797165287,
+      "reveal_deadline": 1797165587,
+      "resolve_time": 1797193787,
       "drand_round": 9104,
       "quant_forecast": {
-        "prob": 0.553405
+        "prob": 0.487831
       },
       "bayesian_forecast": {
-        "prob": 0.550325
+        "prob": 0.488527
       },
-      "calibrated_consensus_prob": 0.552019,
-      "edge_vs_market_bps": -333
+      "calibrated_consensus_prob": 0.488144,
+      "edge_vs_market_bps": 77
     },
     {
       "task_id": "hl-vol-9-SOL",
@@ -607,9 +607,9 @@
       "question": "Predict SOL next-8h realized volatility quantiles (q10..q90, annualized %).",
       "task_type": "quantile",
       "market_prob": 0.5,
-      "volume_24h_usd": 97209183.16,
-      "mark_price": 57.461,
-      "funding_rate_hourly": 4.7866e-06,
+      "volume_24h_usd": 98686286.69,
+      "mark_price": 57.316,
+      "funding_rate_hourly": -1.0867e-06,
       "baseline_quantiles": [
         46.8,
         62.4,
@@ -617,26 +617,26 @@
         97.5,
         124.8
       ],
-      "commit_deadline": 1797163296,
-      "reveal_deadline": 1797163596,
-      "resolve_time": 1797191796,
+      "commit_deadline": 1797165287,
+      "reveal_deadline": 1797165587,
+      "resolve_time": 1797193787,
       "drand_round": 9205,
       "quant_forecast": {
         "quantiles": [
-          48.323,
-          64.431,
-          80.539,
-          100.674,
-          128.862
+          47.146,
+          62.861,
+          78.576,
+          98.22,
+          125.722
         ]
       },
       "bayesian_forecast": {
         "quantiles": [
-          46.648,
-          63.479,
-          80.151,
-          101.19,
-          133.37
+          45.68,
+          62.163,
+          78.488,
+          99.091,
+          130.604
         ]
       }
     },
@@ -647,13 +647,13 @@
       "question": "Will HYPE 8h Hyperliquid funding close positive (current +1.00 bps/8h)?",
       "task_type": "binary",
       "market_prob": 0.71095,
-      "volume_24h_usd": 149626001.45,
-      "mark_price": 60.602,
+      "volume_24h_usd": 152246490.04,
+      "mark_price": 60.856,
       "funding_rate_hourly": 1.25e-05,
       "baseline_quantiles": [],
-      "commit_deadline": 1797163296,
-      "reveal_deadline": 1797163596,
-      "resolve_time": 1797191796,
+      "commit_deadline": 1797165287,
+      "reveal_deadline": 1797165587,
+      "resolve_time": 1797193787,
       "drand_round": 9106,
       "quant_forecast": {
         "prob": 0.636453
@@ -671,8 +671,8 @@
       "question": "Predict HYPE next-8h realized volatility quantiles (q10..q90, annualized %).",
       "task_type": "quantile",
       "market_prob": 0.5,
-      "volume_24h_usd": 149626001.45,
-      "mark_price": 60.602,
+      "volume_24h_usd": 152246490.04,
+      "mark_price": 60.856,
       "funding_rate_hourly": 1.25e-05,
       "baseline_quantiles": [
         46.8,
@@ -681,9 +681,9 @@
         97.5,
         124.8
       ],
-      "commit_deadline": 1797163296,
-      "reveal_deadline": 1797163596,
-      "resolve_time": 1797191796,
+      "commit_deadline": 1797165287,
+      "reveal_deadline": 1797165587,
+      "resolve_time": 1797193787,
       "drand_round": 9207,
       "quant_forecast": {
         "quantiles": [
@@ -707,9 +707,11 @@
   ],
   "og_galileo": {
     "chain_id": 16602,
-    "block_number": 70701257,
+    "block_number": 70705433,
     "rpc_url": "https://evmrpc-testnet.0g.ai",
     "explorer_url": "https://chainscan-galileo.0g.ai",
+    "registry_address": "0xf60c1725c854cb5C7a113BB63801631a715e42bA",
+    "deploy_tx": "0x98cbcf15e052d25f7595b6c78e7c0d340873f61af10cdccd668ebd854c0aff73",
     "reachable": true,
     "latest_audit_call": {
       "netuid": 1,

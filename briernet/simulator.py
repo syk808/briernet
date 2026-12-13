@@ -24,6 +24,8 @@ from briernet.miners.models import (
 )
 from briernet.neurons.validator import BrierNetValidatorEngine
 from briernet.og_bridge import (
+    OG_GALILEO_DEPLOY_TX,
+    OG_GALILEO_REGISTRY_ADDRESS,
     format_registry_call_params,
     probe_og_galileo,
     write_og_storage_artifact,
@@ -217,6 +219,8 @@ def run_full_benchmark(
             "block_number": og_status.block_number if og_status else 0,
             "rpc_url": "https://evmrpc-testnet.0g.ai",
             "explorer_url": "https://chainscan-galileo.0g.ai",
+            "registry_address": OG_GALILEO_REGISTRY_ADDRESS,
+            "deploy_tx": OG_GALILEO_DEPLOY_TX,
             "reachable": og_status.reachable if og_status else False,
             "latest_audit_call": registry_params,
         },

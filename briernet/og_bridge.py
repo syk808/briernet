@@ -19,6 +19,8 @@ from briernet.commit_reveal import canonical_json
 OG_GALILEO_CHAIN_ID = 16602
 OG_GALILEO_RPC_URL = "https://evmrpc-testnet.0g.ai"
 OG_GALILEO_EXPLORER_URL = "https://chainscan-galileo.0g.ai"
+OG_GALILEO_REGISTRY_ADDRESS = "0xf60c1725c854cb5C7a113BB63801631a715e42bA"
+OG_GALILEO_DEPLOY_TX = "0x98cbcf15e052d25f7595b6c78e7c0d340873f61af10cdccd668ebd854c0aff73"
 
 
 @dataclass(frozen=True)

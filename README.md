@@ -2,7 +2,7 @@
 
 **Live Interactive Dashboard**: https://syk808.github.io/briernet/
 **Primary Track**: 2026 Bittensor Global Hackathon — Track 1 (Build a Subnet)
-**Modular Audit Bridge**: 0G Bridge by AKINDO (0G Galileo Testnet `16602` + content-addressed SHA-256 bundles)
+**Modular Audit Bridge**: 0G Bridge by AKINDO — Live on **0G Galileo Testnet (`16602`)**: [`0xf60c1725c854cb5C7a113BB63801631a715e42bA`](https://chainscan-galileo.0g.ai/address/0xf60c1725c854cb5C7a113BB63801631a715e42bA) ([deploy tx](https://chainscan-galileo.0g.ai/tx/0x98cbcf15e052d25f7595b6c78e7c0d340873f61af10cdccd668ebd854c0aff73))
 
 BrierNet is a Bittensor subnet whose miners compete to produce **calibrated, manipulation-resistant probability distributions and volatility quantiles** for live **Polymarket** prediction markets and **Hyperliquid** perpetual futures regimes, anchored into an immutable SHA-256 Merkle audit registry on **0G Galileo Testnet (`16602`)**.
 
